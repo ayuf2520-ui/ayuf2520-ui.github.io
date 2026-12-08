@@ -1,0 +1,25 @@
+body {
+    font-family:Arial, sans-serif;
+    background-color: aliceblue;
+    margin: 50px;
+}
+
+h1 {
+    color:blue;
+}
+
+h2 {
+    color:brown;
+}
+
+p {
+    font-size: 18px;
+    color:black
+}
+
+.highlight {
+    background-color: aliceblue;
+}
+img {
+    border-radius: 30%;
+}
